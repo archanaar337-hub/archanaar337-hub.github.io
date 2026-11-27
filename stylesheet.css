@@ -774,3 +774,49 @@ body {
     margin-bottom: 12px;
     padding-right: 45px;
 }
+/* Mobile Responsive Polish */
+@media (max-width: 768px) {
+    .header {
+        padding: 12px 5%;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar a {
+        margin-left: 0;
+        font-size: 13px;
+    }
+
+    .home {
+        padding-top: 130px;
+    }
+
+    /* Fix More About Me & Download CV buttons spacing */
+    .btn-box,
+    .home-sci + .btn-box {
+        display: inline-block;
+        margin: 8px 6px;
+    }
+
+    /* Hide duplicate second photo in About section on mobile */
+    .about-img {
+        display: none;
+    }
+
+    /* Make 3 project cards stack cleanly in 1 column on phone */
+    .portfolio-content {
+        grid-template-columns: 1fr;
+    }
+
+    /* Make Tools & Platforms 1 column on small phones */
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+}
